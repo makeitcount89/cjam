@@ -1,0 +1,1790 @@
+{
+ "revolut": {
+  "brand": "Revolut",
+  "raw": {
+   "productId": "550e8400-e29b-41d4-a716-446655440003",
+   "lastUpdated": "2026-11-10T10:23:36.299449Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Revolut Instant Access Savings",
+   "description": "A savings account that earns variable interest on AUD balances. Interest accrues and is applied daily. Features and fees will vary based on paid plan tier (Standard, Plus, Premium, Metal, Ultra).",
+   "brand": "Revolut",
+   "isTailored": false,
+   "additionalInformation": {
+    "termsUri": "https://www.revolut.com/en-AU/legal/savings-account/",
+    "overviewUri": "https://www.revolut.com/en-AU/savings/",
+    "eligibilityUri": "https://www.revolut.com/en-AU/legal/savings-account/",
+    "feesAndPricingUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/"
+   },
+   "cardArt": [],
+   "features": [
+    {
+     "additionalInfo": "Manage your everyday spending with powerful budgeting and analytics, transfer money abroad, spend easily in the local currency, and so much more.",
+     "featureType": "DIGITAL_BANKING"
+    },
+    {
+     "additionalInfo": "Real-time transaction monitoring, instant card freeze via app and disposable virtual card numbers.",
+     "featureType": "FRAUD_PROTECTION"
+    },
+    {
+     "additionalValue": "Instant push notifications available and can be customised in-app",
+     "featureType": "NOTIFICATIONS"
+    },
+    {
+     "additionalValue": "Standard plan",
+     "additionalInfo": "Features and benefits will vary depending on your plan - see our website for more info. Plan-specific fees and benefits are tied to your Revolut Personal Account.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/our-pricing-plans/",
+     "featureType": "OTHER"
+    },
+    {
+     "additionalValue": "Plus plan",
+     "additionalInfo": "Features and benefits will vary depending on your plan - see our website for more info. Plan-specific fees and benefits are tied to your Revolut Personal Account.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/our-pricing-plans/",
+     "featureType": "OTHER"
+    },
+    {
+     "additionalValue": "Premium plan",
+     "additionalInfo": "Features and benefits will vary depending on your plan - see our website for more info. Plan-specific fees and benefits are tied to your Revolut Personal Account.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/our-pricing-plans/",
+     "featureType": "OTHER"
+    },
+    {
+     "additionalValue": "Metal plan",
+     "additionalInfo": "Features and benefits will vary depending on your plan - see our website for more info. Plan-specific fees and benefits are tied to your Revolut Personal Account.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/our-pricing-plans/",
+     "featureType": "OTHER"
+    },
+    {
+     "additionalValue": "Ultra plan",
+     "additionalInfo": "Features and benefits will vary depending on your plan - see our website for more info. Plan-specific fees and benefits are tied to your Revolut Personal Account.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/our-pricing-plans/",
+     "featureType": "OTHER"
+    }
+   ],
+   "constraints": [],
+   "eligibility": [
+    {
+     "additionalValue": "18",
+     "eligibilityType": "MIN_AGE"
+    },
+    {
+     "additionalInfo": "Available to eligible customers only. Business customers should apply for a Revolut Business account.",
+     "eligibilityType": "NATURAL_PERSON"
+    },
+    {
+     "additionalValue": "Must be an Australian resident with a valid Australian residential address",
+     "additionalInfo": "Australian residents including temporary visa holders are eligible. Non-residents are not eligible for an Australian Revolut account.",
+     "eligibilityType": "RESIDENCY_STATUS"
+    }
+   ],
+   "fees": [],
+   "depositRates": [
+    {
+     "additionalInfo": "Standard Plan p.a. variable interest rate. Interest is earnt and paid daily. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.03",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Standard Plan",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "1000000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Plus Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.03",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Plus Plan",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "1000000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Premium Plan p.a. variable interest rate (balances up to $250,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.0415",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Premium Plan (balances up to $250,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "250000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Premium Plan p.a. variable interest rate (balances from $250,001 up to $1,000,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.03",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Premium Plan (balances from $250,001 up to $1,000,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250001.0",
+       "maximumValue": "1000000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Metal Plan p.a. variable interest rate (balances up to $250,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.0485",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Metal Plan (balances up to $250,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "250000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Metal Plan p.a. variable interest rate (balances from $250,001 up to $1,000,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.0415",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Metal Plan (balances from $250,001 up to $1,000,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250001.0",
+       "maximumValue": "1000000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Ultra Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.0555",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Ultra Plan (balances up to $250,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "250000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Ultra Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.0485",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Ultra Plan (balances from $250,001 up to $1,000,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250001.0",
+       "maximumValue": "1000000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalValue": "P3M",
+     "additionalInfo": "Boosted promotional rate for 3 months on balances up to $50,000, available to new Revolut AU retail customers subject to specific conditions. After 3 months, rate will revert to your default plan rate",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.065",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "High Yield Savings Promotional Rate (balances up to $50,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "50000.0",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "additionalValue": "P3M",
+         "additionalInfo": "Available to new Revolut customers who create a Revolut Instant Access Savings account within 1 month of completing KYC verification, during the promotional sign-up window. The promotional rate applies for 3 months from savings account creation, after which the default plan rate applies.",
+         "rateApplicabilityType": "NEW_CUSTOMER"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "lendingRates": []
+  }
+ },
+ "ing": {
+  "brand": "ING BANK (Australia) Ltd",
+  "raw": {
+   "productId": "68a5c23f-36d8-42fe-b55b-a4849b815448",
+   "effectiveFrom": "2026-07-26T23:00:00.000Z",
+   "effectiveTo": "9999-12-30T13:00:00.000Z",
+   "lastUpdated": "2026-11-12T13:00:00.000Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Savings Booster",
+   "description": "A variable savings account offering bonus interest for eligible customers",
+   "brand": "ING",
+   "isTailored": false,
+   "additionalInformation": {
+    "overviewUri": "https://www.ing.com.au/savings/savings-booster.html"
+   },
+   "features": [
+    {
+     "featureType": "DIGITAL_BANKING"
+    },
+    {
+     "featureType": "UNLIMITED_TXNS"
+    }
+   ],
+   "eligibility": [
+    {
+     "eligibilityType": "MIN_AGE",
+     "additionalValue": "18",
+     "additionalInfo": "You must be aged 18 or over."
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "You must be an Australian resident for taxation purposes."
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "You must maintain an active Orange Everyday in the same name.",
+     "additionalInfoUri": "https://www.ing.com.au/rates-and-fees/savings-interest-rates.html"
+    }
+   ],
+   "fees": [
+    {
+     "name": "Account fee",
+     "feeType": "PERIODIC",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "0.00"
+     },
+     "currency": "AUD",
+     "additionalValue": "P1M",
+     "additionalInfo": "There are $0 monthly fees."
+    }
+   ],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0275",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "2000000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0000",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "2000000.01",
+       "maximumValue": "999999999999.99",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.0060",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "500000.00",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "NEW_ACCOUNTS",
+         "additionalInfo": "This offer applies to new accounts opened within the first four months."
+        }
+       ]
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "NEW_ACCOUNTS",
+       "additionalInfo": "This offer applies to new accounts opened within the first four months."
+      }
+     ],
+     "additionalValue": "P1M",
+     "additionalInfo": "On balances up to $500,000, if you haven't previously held a personal savings account with ING, for a period of 4 months from the date of account opening. The Welcome rate applies in addition to the Base rate and, if applicable, the Boost rate."
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0315",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "500000.00",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+         "additionalValue": "100.00",
+         "additionalInfo": "Grow your account balance by at least $100 this month (not including any interest earned)."
+        }
+       ]
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "100.00",
+       "additionalInfo": "Grow your account balance by at least $100 this month (not including any interest earned)."
+      }
+     ],
+     "additionalValue": "Grow your account balance by at least $100 this month (not including any interest earned). Eligibility is assessed at the end of the month."
+    }
+   ]
+  }
+ },
+ "rabobank": {
+  "brand": "Rabobank",
+  "raw": {
+   "productId": "f5079e11-c89f-43bf-bd15-91df6602699d",
+   "lastUpdated": "2026-11-16T23:47:27Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "PremiumSaver",
+   "description": "Reward yourself with a higher rate for your good savings habits. Our PremiumSaver is simple, by growing your monthly balance your interest rate increases.",
+   "brand": "Rabobank",
+   "applicationUri": "https://myapplication.rabobank.com.au/apply?CONT=AU&PID=PREMIUM",
+   "isTailored": false,
+   "additionalInformation": {
+    "overviewUri": "https://www.rabobank.com.au/premiumsaver/",
+    "termsUri": "https://www.rabobank.com.au/termsandconditions",
+    "feesAndPricingUri": "https://www.rabobank.com.au/rates/personal-rates/"
+   },
+   "features": [
+    {
+     "featureType": "DIGITAL_BANKING",
+     "additionalInfo": "Online and mobile banking.",
+     "additionalInfoUri": "https://www.rabobank.com.au/mobile-banking-app#ROSapp"
+    },
+    {
+     "featureType": "NOTIFICATIONS",
+     "additionalValue": "Includes advanced notifications sent to clients.",
+     "additionalInfo": "An alert about future events or notifications."
+    },
+    {
+     "featureType": "OTHER",
+     "additionalInfo": "From February 1 2012, the Financial Claims Scheme applies to eligible deposits with a balance up to $250,000 per account holder, per Authorised Deposit-taking Institution.",
+     "additionalInfoUri": "https://www.rabobank.com.au/banking/deposits"
+    },
+    {
+     "featureType": "UNLIMITED_TXNS",
+     "additionalInfo": "Unlimited free transactions available to clients."
+    }
+   ],
+   "constraints": [
+    {
+     "constraintType": "MIN_BALANCE",
+     "additionalValue": "0.00"
+    },
+    {
+     "constraintType": "OTHER",
+     "additionalInfo": "New customers are required to open and maintain a High Interest Savings Account (HISA) which is a variable rate at-call savings account which does not charge fees and has no minimum balance requirement."
+    },
+    {
+     "constraintType": "OTHER",
+     "additionalInfo": "Funds can only be transferred externally to the nominated linked account."
+    }
+   ],
+   "eligibility": [
+    {
+     "eligibilityType": "MIN_AGE",
+     "additionalValue": "18",
+     "additionalInfo": "Each individual owner of an account must be at least 18 years old."
+    },
+    {
+     "eligibilityType": "NATURAL_PERSON",
+     "additionalInfo": "Available only to Individual account owners or Joint account owners."
+    },
+    {
+     "eligibilityType": "RESIDENCY_STATUS",
+     "additionalValue": "Each individual owner of an account must be residing in and tax resident of Australia."
+    }
+   ],
+   "fees": [
+    {
+     "name": "Account keeping fee",
+     "feeType": "PERIODIC",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "0.00"
+     },
+     "currency": "AUD",
+     "additionalValue": "P1M"
+    }
+   ],
+   "depositRates": [
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.05",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Balance",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "250000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "200.00",
+       "additionalInfo": "Balance increased by $200 a month, excluding interest paid",
+       "additionalInfoUri": "https://www.rabobank.com.au/premiumsaver/"
+      }
+     ],
+     "additionalValue": "Balance increased by $200 a month, excluding interest paid",
+     "additionalInfo": "Bonus Variable Rate",
+     "additionalInfoUri": "https://www.rabobank.com.au/rates/personal-rates/"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.009",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Balance",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "250000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "OTHER",
+       "additionalInfo": "Balance not increased by $200 a month, excluding interest paid",
+       "additionalInfoUri": "https://www.rabobank.com.au/premiumsaver/"
+      }
+     ],
+     "additionalInfo": "Minimum Variable Rate",
+     "additionalInfoUri": "https://www.rabobank.com.au/rates/personal-rates/"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0335",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Balance",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250000.01",
+       "maximumValue": "1000000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "200.00",
+       "additionalInfo": "Balance increased by $200 a month, excluding interest paid",
+       "additionalInfoUri": "https://www.rabobank.com.au/premiumsaver/"
+      }
+     ],
+     "additionalValue": "Balance increased by $200 a month, excluding interest paid",
+     "additionalInfo": "Bonus Variable Rate",
+     "additionalInfoUri": "https://www.rabobank.com.au/rates/personal-rates/"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.009",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Balance",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250000.01",
+       "maximumValue": "1000000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "OTHER",
+       "additionalInfo": "Balance not increased by $200 a month, excluding interest paid",
+       "additionalInfoUri": "https://www.rabobank.com.au/premiumsaver/"
+      }
+     ],
+     "additionalInfo": "Minimum Variable Rate",
+     "additionalInfoUri": "https://www.rabobank.com.au/rates/personal-rates/"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0335",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Balance",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "1000000.01",
+       "maximumValue": "2000000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "200.00",
+       "additionalInfo": "Balance increased by $200 a month, excluding interest paid",
+       "additionalInfoUri": "https://www.rabobank.com.au/premiumsaver/"
+      }
+     ],
+     "additionalValue": "Balance increased by $200 a month, excluding interest paid",
+     "additionalInfo": "Bonus Variable Rate",
+     "additionalInfoUri": "https://www.rabobank.com.au/rates/personal-rates/"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.009",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Balance",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "1000000.01",
+       "maximumValue": "2000000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "OTHER",
+       "additionalInfo": "Balance not increased by $200 a month, excluding interest paid",
+       "additionalInfoUri": "https://www.rabobank.com.au/premiumsaver/"
+      }
+     ],
+     "additionalInfo": "Minimum Variable Rate",
+     "additionalInfoUri": "https://www.rabobank.com.au/rates/personal-rates/"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0335",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Balance",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "2000000.01",
+       "maximumValue": "3000000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "200.00",
+       "additionalInfo": "Balance increased by $200 a month, excluding interest paid",
+       "additionalInfoUri": "https://www.rabobank.com.au/premiumsaver/"
+      }
+     ],
+     "additionalValue": "Balance increased by $200 a month, excluding interest paid",
+     "additionalInfo": "Bonus Variable Rate",
+     "additionalInfoUri": "https://www.rabobank.com.au/rates/personal-rates/"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.009",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Balance",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "2000000.01",
+       "maximumValue": "3000000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "OTHER",
+       "additionalInfo": "Balance not increased by $200 a month, excluding interest paid",
+       "additionalInfoUri": "https://www.rabobank.com.au/premiumsaver/"
+      }
+     ],
+     "additionalInfo": "Minimum Variable Rate",
+     "additionalInfoUri": "https://www.rabobank.com.au/rates/personal-rates/"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0335",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Balance",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "3000000.01",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "200.00",
+       "additionalInfo": "Balance increased by $200 a month, excluding interest paid",
+       "additionalInfoUri": "https://www.rabobank.com.au/premiumsaver/"
+      }
+     ],
+     "additionalValue": "Balance increased by $200 a month, excluding interest paid",
+     "additionalInfo": "Bonus Variable Rate",
+     "additionalInfoUri": "https://www.rabobank.com.au/rates/personal-rates/"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.009",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Balance",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "3000000.01",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "OTHER",
+       "additionalInfo": "Balance not increased by $200 a month, excluding interest paid",
+       "additionalInfoUri": "https://www.rabobank.com.au/premiumsaver/"
+      }
+     ],
+     "additionalInfo": "Minimum Variable Rate",
+     "additionalInfoUri": "https://www.rabobank.com.au/rates/personal-rates/"
+    }
+   ]
+  }
+ },
+ "bankwest": {
+  "brand": "Bankwest",
+  "raw": {
+   "features": [
+    {
+     "featureType": "OTHER",
+     "additionalInfo": "You can bank over the phone.",
+     "additionalInfoUri": "https://www.bankwest.com.au/content/dam/bankwest/documents/legal-library/PDS_20210630-173253.pdf"
+    },
+    {
+     "featureType": "DIGITAL_BANKING",
+     "additionalInfo": "Bank on the go with the Bankwest App. Use Bankwest Online Banking (BOB) to access your money and manage your everyday banking subject to conditions of use. Limits may apply.",
+     "additionalInfoUri": "https://www.bankwest.com.au/content/dam/bankwest/documents/legal-library/PDS_20210630-173253.pdf"
+    },
+    {
+     "featureType": "OTHER",
+     "additionalInfo": "Create a goal, set up regular deposits and track your progress in the app.",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts"
+    },
+    {
+     "featureType": "OTHER",
+     "additionalInfo": "Customers may receive deposits directly into the account. A 'Linked Account' - being an eligible Bankwest Easy Transaction Account - is required to withdraw funds from the account.",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "featureType": "NOTIFICATIONS",
+     "additionalValue": "Alerts",
+     "additionalInfo": "Set up Alerts through the Bankwest App to get notified about important account activity.",
+     "additionalInfoUri": "https://www.bankwest.com.au/mobile-banking-app"
+    }
+   ],
+   "constraints": [
+    {
+     "constraintType": "MAX_LIMIT",
+     "additionalValue": "2000000.00",
+     "additionalInfo": "Withdrawals via a linked Easy Transaction Account. Maximum Daily Limit $2,000,000.",
+     "additionalInfoUri": "https://www.bankwest.com.au/content/dam/bankwest/documents/legal-library/PDS_20210630-173253.pdf"
+    },
+    {
+     "constraintType": "OPENING_BALANCE",
+     "additionalValue": "0.00",
+     "additionalInfo": "No minimum deposit required to open the account.",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    }
+   ],
+   "eligibility": [
+    {
+     "eligibilityType": "MIN_AGE",
+     "additionalValue": "16",
+     "additionalInfo": "The account is available to personal customers only, aged 16 years or older.",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "eligibilityType": "NATURAL_PERSON",
+     "additionalInfo": "The account is available to personal customers only.",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "You don't have an existing Easy Saver Account already.",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "You need an Easy Transaction Account (you can open one at the same time).",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "You're the only account holder (no joint account holders).",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "eligibilityType": "RESIDENCY_STATUS",
+     "additionalValue": "Australian citizen or Australian permanent resident",
+     "additionalInfo": "Customer must have a residential address in Australia (limited exceptions may apply subject to conditions)",
+     "additionalInfoUri": "https://www.bankwest.com.au/content/dam/bankwest/documents/tmd/Bank-and-Save/26-05-2026/bankwesteasysaver-tmd-210520261051.pdf"
+    }
+   ],
+   "fees": [
+    {
+     "name": "Maintenance Fee",
+     "feeType": "PERIODIC",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "0.00"
+     },
+     "currency": "AUD",
+     "additionalValue": "P1M",
+     "additionalInfo": "No monthly maintenance fees apply to this product.",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "name": "Search Handling Fee",
+     "feeType": "EVENT",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "40.00"
+     },
+     "currency": "AUD",
+     "additionalInfo": "For completion of any search conducted by the Bank (per search)",
+     "additionalInfoUri": "https://www.bankwest.com.au/content/dam/bankwest/documents/legal-library/PDS_20040121-160125.pdf"
+    }
+   ],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.026",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250001.00",
+       "maximumValue": "1000000.99",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalInfo": "Variable Credit Interest.",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.026",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "1000001.00",
+       "maximumValue": "5000000.99",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalInfo": "Variable Credit Interest.",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.026",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "5000001.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalInfo": "Variable Credit Interest.",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.055",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "250000.99",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalInfo": "Variable Credit Interest.",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "depositRateType": "FIXED",
+     "rate": "0.115",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "250000.99",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "NEW_ACCOUNTS"
+        },
+        {
+         "rateApplicabilityType": "ONLINE_ONLY"
+        },
+        {
+         "rateApplicabilityType": "OTHER",
+         "additionalInfo": "Available only to eligible winners of the Bankwest Easy Saver 'Interesting Rates' competition, who opened a new Bankwest Easy Saver account in the Bankwest app during the relevant promotional/prize-pool period using a valid promo code, satisfy the T&Cs, and keep the account open when required. The fixed promotional rate applies for four months from the notified rate-change date, on balances up to $250,000.99, then reverts to the standard variable Easy Saver rate."
+        }
+       ]
+      }
+     ],
+     "additionalInfo": "Available only to eligible winners of the Interesting Rates Competition. The fixed promotional rate applies for four months on balances up to $250,000.99, then reverts to the standard variable Easy Saver rate.",
+     "additionalInfoUri": "https://www.bankwest.com.au/content/dam/bankwest/documents/terms-conditions/bankwest-interesting-rates-competition.pdf"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "250000.99",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "EXISTING_CUST",
+         "additionalInfo": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply.",
+         "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+        }
+       ]
+      }
+     ],
+     "additionalValue": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply.",
+     "additionalInfo": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply."
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.002",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250001.00",
+       "maximumValue": "1000000.99",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "EXISTING_CUST",
+         "additionalInfo": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply.",
+         "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+        }
+       ]
+      }
+     ],
+     "additionalValue": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply.",
+     "additionalInfo": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply."
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.002",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "1000001.00",
+       "maximumValue": "5000000.99",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "EXISTING_CUST",
+         "additionalInfo": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply.",
+         "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+        }
+       ]
+      }
+     ],
+     "additionalValue": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply.",
+     "additionalInfo": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply."
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.002",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "5000001.00",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "EXISTING_CUST",
+         "additionalInfo": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply.",
+         "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+        }
+       ]
+      }
+     ],
+     "additionalValue": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply.",
+     "additionalInfo": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply."
+    },
+    {
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.0075",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "250000.99",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "NEW_ACCOUNTS",
+         "additionalInfo": "The variable introductory rate is paid on a tiered basis on all balances in the account. The Easy Saver variable introductory rate only applies to new accounts. Not available if you've had the introductory rate on an Easy Saver Account in the last two years. Variable introductory rate and term are set out in the welcome letter. At the end of the introductory rate term, the account reverts to the Easy Saver standard variable rate applicable at that time. Only one account allowed per customer (not available for joint accounts).",
+         "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+        }
+       ]
+      }
+     ],
+     "additionalValue": "P4M",
+     "additionalInfo": "4 month variable introductory rate",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.027",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250001.00",
+       "maximumValue": "1000000.99",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "NEW_ACCOUNTS",
+         "additionalInfo": "The variable introductory rate is paid on a tiered basis on all balances in the account. The Easy Saver variable introductory rate only applies to new accounts. Not available if you;ve had the introductory rate on an Easy Saver Account in the last two years. Variable introductory rate and term are set out in the welcome letter. At the end of the introductory rate term, the account reverts to the Easy Saver standard variable rate applicable at that time. Only one account allowed per customer (not available for joint accounts).",
+         "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+        }
+       ]
+      }
+     ],
+     "additionalValue": "P4M",
+     "additionalInfo": "4 month variable introductory rate",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.027",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "1000001.00",
+       "maximumValue": "5000000.99",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "NEW_ACCOUNTS",
+         "additionalInfo": "The variable introductory rate is paid on a tiered basis on all balances in the account. The Easy Saver variable introductory rate only applies to new accounts. Not available if you've had the introductory rate on an Easy Saver Account in the last two years. Variable introductory rate and term are set out in the welcome letter. At the end of the introductory rate term, the account reverts to the Easy Saver standard variable rate applicable at that time. Only one account allowed per customer (not available for joint accounts).",
+         "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+        }
+       ]
+      }
+     ],
+     "additionalValue": "P4M",
+     "additionalInfo": "4 month variable introductory rate",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    },
+    {
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.027",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "5000001.00",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "NEW_ACCOUNTS",
+         "additionalInfo": "The variable introductory rate is paid on a tiered basis on all balances in the account. The Easy Saver variable introductory rate only applies to new accounts. Not available if you've had the introductory rate on an Easy Saver Account in the last two years. Variable introductory rate and term are set out in the welcome letter. At the end of the introductory rate term, the account reverts to the Easy Saver standard variable rate applicable at that time. Only one account allowed per customer (not available for joint accounts).",
+         "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+        }
+       ]
+      }
+     ],
+     "additionalValue": "P4M",
+     "additionalInfo": "4 month variable introductory rate",
+     "additionalInfoUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+    }
+   ],
+   "productId": "d10438974ab8417bab388149da5053bb",
+   "effectiveTo": "9999-12-31T00:00:00.000Z",
+   "lastUpdated": "2026-12-10T01:15:03.000Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Bankwest Easy Saver",
+   "description": "The Easy Saver Account is our flexible savings account that lets you earn credit interest on a tiered basis on all balances in the account with no minimum monthly deposit (you can also move your money in and out of your account without affecting your interest rate). Credit interest is calculated at the applicable rate on that portion of the balance which falls within each of the tiers.",
+   "brand": "Bankwest",
+   "brandName": "Bankwest",
+   "applicationUri": "https://www.bankwest.com.au/savings-accounts/high-interest",
+   "isTailored": false,
+   "additionalInformation": {
+    "overviewUri": "https://www.bankwest.com.au/savings-accounts/high-interest",
+    "termsUri": "https://www.bankwest.com.au/savings-accounts/high-interest",
+    "eligibilityUri": "https://www.bankwest.com.au/savings-accounts/high-interest",
+    "feesAndPricingUri": "https://www.bankwest.com.au/savings-accounts/high-interest"
+   }
+  }
+ },
+ "teachers": {
+  "brand": "Teachers Mutual Bank",
+  "raw": {
+   "productId": "501d1af4-4a3a-4b5f-a90f-c5a0933fb4a5",
+   "lastUpdated": "2026-11-12T07:34:03.000+11:00",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Starter Saver account",
+   "description": "Starter Saver Account is a high interest savings account for Under 30 year olds that rewards savings.",
+   "brand": "TMB",
+   "brandName": "Teachers Mutual Bank",
+   "applicationUri": "https://www.tmbank.com.au/banking/starter-saver",
+   "isTailored": false,
+   "additionalInformation": {
+    "overviewUri": "https://www.tmbank.com.au/banking/starter-saver",
+    "termsUri": "https://www.tmbank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+    "eligibilityUri": "https://www.tmbank.com.au/banking/starter-saver",
+    "feesAndPricingUri": "https://www.tmbank.com.au/content/dam/documents/collateral/fees-and-charges.pdf"
+   },
+   "features": [
+    {
+     "featureType": "OTHER",
+     "additionalInfo": "The product pays members a higher rate of interest on balances up to $50,000.00, with a stepped down rate for balances $50,000.01 and over. Members have funds available at call, with flexibility to access their funds without forfeiting interest within a calendar month."
+    },
+    {
+     "featureType": "DIGITAL_BANKING"
+    },
+    {
+     "featureType": "NPP_PAYID"
+    },
+    {
+     "featureType": "NPP_ENABLED"
+    },
+    {
+     "featureType": "NOTIFICATIONS",
+     "additionalValue": "Track payments with SMS and email alerts."
+    },
+    {
+     "featureType": "UNLIMITED_TXNS"
+    }
+   ],
+   "eligibility": [
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "You must be a member. Membership is open to current or retired employees of the Australian education sector or family members of members (i.e. shareholders) of the Bank.",
+     "additionalInfoUri": "https://www.tmbank.com.au/banking/starter-saver"
+    },
+    {
+     "eligibilityType": "RESIDENCY_STATUS",
+     "additionalValue": "Individuals must be citizens or permanent residents of Australia."
+    },
+    {
+     "eligibilityType": "MAX_AGE",
+     "additionalValue": "29",
+     "additionalInfo": "This Product is only available for members aged under 30 years and Students"
+    }
+   ],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0575",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Starter Saver account_Tier_1",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "50000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalInfo": "The product pays members a higher rate of interest on balances up to $20,000.00, with a stepped down rate for balances $20,000.01 and over. Members have funds available at call, with flexibility to access their funds without forfeiting interest within a calendar month."
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0475",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Starter Saver account_Tier_2",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "50000.01",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalInfo": "The product pays members a higher rate of interest on balances up to $20,000.00, with a stepped down rate for balances $20,000.01 and over. Members have funds available at call, with flexibility to access their funds without forfeiting interest within a calendar month."
+    }
+   ]
+  }
+ },
+ "defence-salute": {
+  "brand": "Defence Bank",
+  "raw": {
+   "productId": "119",
+   "effectiveFrom": "2026-04-01T00:00:00.000+11:00",
+   "effectiveTo": "2029-12-31T00:00:00.000+11:00",
+   "lastUpdated": "2026-11-17T00:00:00.000+11:00",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Salute Account",
+   "description": "Our Salute savings account rewards Australian Defence Force members who have been deployed, have reached 15 and 25 years of service or have transitioned with bonus interest for 12 months.",
+   "brand": "Defence Bank",
+   "brandName": "Defence Bank Limited",
+   "applicationUri": "https://join.defencebank.com.au",
+   "isTailored": false,
+   "additionalInformation": {
+    "overviewUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/",
+    "termsUri": "https://www.defencebank.com.au/tools-and-advice/legal-and-compliance/disclosure-documents/",
+    "eligibilityUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/",
+    "feesAndPricingUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/",
+    "additionalOverviewUris": [],
+    "additionalTermsUris": [],
+    "additionalEligibilityUris": [],
+    "additionalFeesAndPricingUris": [],
+    "additionalBundleUris": []
+   },
+   "cardArt": [],
+   "bundles": [],
+   "features": [
+    {
+     "featureType": "DIGITAL_BANKING",
+     "additionalValue": "Access via our award-winning banking app.",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    },
+    {
+     "featureType": "NPP_ENABLED",
+     "additionalValue": "Faster, Simper ways to make payments",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    },
+    {
+     "featureType": "OTHER",
+     "additionalValue": "A new digital way to pre-authorise payments directly from your bank account.",
+     "additionalInfo": "PayTo",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    },
+    {
+     "featureType": "BONUS_REWARDS",
+     "additionalValue": "A high bonus interest for 12 months",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    },
+    {
+     "featureType": "OTHER",
+     "additionalValue": "Rewards deployment",
+     "additionalInfo": "Rewards your service milestones",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    },
+    {
+     "featureType": "UNLIMITED_TXNS",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    },
+    {
+     "featureType": "BILL_PAYMENT",
+     "additionalInfo": "BPay",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    },
+    {
+     "featureType": "NPP_PAYID",
+     "additionalInfo": "Faster, Simper ways to make payments",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    }
+   ],
+   "constraints": [],
+   "eligibility": [
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "Available to ADF members who are within 12 Months either side of milestones.",
+     "additionalInfoUri": "https://www.defencebank.com.au/tools-and-advice/legal-and-compliance/disclosure-documents/"
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "Product available only for members who meet a recognised ADF milestone.",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "$1500 per month into your Everyday Access account.",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    },
+    {
+     "eligibilityType": "EMPLOYMENT_STATUS",
+     "additionalInfo": "Our Salute account rewards those who have been deployed, have reached 15 and 25 years of service or have transitioned out with bonus interest for 12 months.",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    }
+   ],
+   "fees": [
+    {
+     "name": "BPAY",
+     "feeType": "EVENT",
+     "additionalInfo": "We don't charge a fee for BPAY",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "0.00"
+     },
+     "discounts": []
+    },
+    {
+     "name": "Same day transfers (via Swift/RTGS) - Inward",
+     "feeType": "EVENT",
+     "additionalInfo": "Charged when funds transferred via Swift/RTGS (same day).",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "6.80"
+     },
+     "discounts": []
+    },
+    {
+     "name": "Same day transfers (via Swift/RTGS) - Outward",
+     "feeType": "EVENT",
+     "additionalInfo": "Charged when funds transferred via Swift/RTGS (same day).",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "11.80"
+     },
+     "discounts": []
+    },
+    {
+     "name": "Record search fee",
+     "feeType": "EVENT",
+     "additionalInfo": "Charged where you request we search our records and retrieve documents.",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "50.00"
+     },
+     "discounts": []
+    },
+    {
+     "name": "Dormant fee",
+     "feeType": "EVENT",
+     "additionalInfo": "This fee may be charged in certain circumstances when your membership is redeemed by us due to non-activity of more than 12 months.",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "20.00"
+     },
+     "discounts": []
+    },
+    {
+     "name": "Ultimate Package annual fee",
+     "feeType": "PERIODIC",
+     "additionalValue": "P1Y",
+     "additionalInfo": "Package related to a home loan Ultimate Package.",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "96.00"
+     },
+     "discounts": []
+    },
+    {
+     "name": "Dishonours (if insufficient funds)",
+     "feeType": "EVENT",
+     "additionalInfo": "We don't charge a fee for dishonours",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "0.00"
+     },
+     "discounts": []
+    },
+    {
+     "name": "EFTPOS transactions",
+     "feeType": "EVENT",
+     "additionalInfo": "We don't charge a fee for EFTPOS transactions",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "0.00"
+     },
+     "discounts": []
+    },
+    {
+     "name": "PayTo",
+     "feeType": "EVENT",
+     "additionalInfo": "We don't charge a fee for PayTo",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "0.00"
+     },
+     "discounts": []
+    },
+    {
+     "name": "Internal transfers between Defence Bank accounts",
+     "feeType": "EVENT",
+     "additionalInfo": "We don't charge a fee for Internal transfers between Defence Bank accounts",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "0.00"
+     },
+     "discounts": []
+    },
+    {
+     "name": "Monthly account-keeping fee",
+     "feeType": "PERIODIC",
+     "additionalInfo": "We don't charge a monthly account-keeping fee",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "0.00"
+     },
+     "discounts": []
+    },
+    {
+     "name": "Pay anyone using a BSB and account or PayID",
+     "feeType": "EVENT",
+     "additionalInfo": "We don't charge a fee for Pay anyone using a BSB and account number or PAYID",
+     "additionalInfoUri": "https://www.defencebank.com.au/globalassets/documents/fees--charges/defence-bank-fees-and-charges-schedule.pdf",
+     "feeMethodUType": "fixedAmount",
+     "fixedAmount": {
+      "amount": "0.00"
+     },
+     "discounts": []
+    }
+   ],
+   "depositRates": [
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0600",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [],
+     "additionalInfo": "Bonus rate is the total rate payable for the first 12 months.",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0425",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [],
+     "additionalInfo": "Base variable rate. Account balances above $250,000. The variable rate after 12 months.",
+     "additionalInfoUri": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/"
+    }
+   ],
+   "lendingRates": []
+  }
+ },
+ "ubank": {
+  "brand": "Ubank",
+  "raw": {
+   "productId": "1",
+   "effectiveFrom": "2017-11-30T13:30:00.0000000Z",
+   "lastUpdated": "2026-11-09T22:00:34.1139192Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Save account",
+   "description": "Save account",
+   "brand": "ubank",
+   "applicationUri": "https://www.ubank.com.au",
+   "isTailored": false,
+   "additionalInformation": {
+    "overviewUri": "https://www.ubank.com.au/banking/savings-account",
+    "termsUri": "https://www.ubank.com.au/general-terms",
+    "feesAndPricingUri": "https://www.ubank.com.au/feesandlimits"
+   },
+   "features": [
+    {
+     "featureType": "DIGITAL_BANKING"
+    },
+    {
+     "featureType": "FRAUD_PROTECTION"
+    },
+    {
+     "featureType": "NOTIFICATIONS",
+     "additionalValue": "Customers can configure notifications for incoming and outgoing payments, services disruptions and updates, bonus interest reminders, low balance alerts and account access."
+    },
+    {
+     "featureType": "NPP_ENABLED"
+    },
+    {
+     "featureType": "NPP_PAYID"
+    },
+    {
+     "featureType": "UNLIMITED_TXNS"
+    }
+   ],
+   "eligibility": [
+    {
+     "eligibilityType": "MIN_AGE",
+     "additionalValue": "16"
+    },
+    {
+     "eligibilityType": "NATURAL_PERSON"
+    },
+    {
+     "eligibilityType": "RESIDENCY_STATUS",
+     "additionalValue": "an Australian citizen or permanent resident with an Australian residential address"
+    }
+   ],
+   "depositRates": [
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.056",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Bonus Balance Tier 1",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "100000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalValue": "Customer must grow their total Save account balances by at least $1 each month, excluding interest credits. Does not include accounts that are linked as offsets at the end of the month.",
+     "additionalInfo": "Everyday Bonus Rate"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.056",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Bonus Balance Tier 2",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "100000.01",
+       "maximumValue": "250000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalValue": "Customer must grow their total Save account balances by at least $1 each month, excluding interest credits. Does not include accounts that are linked as offsets at the end of the month.",
+     "additionalInfo": "Everyday Bonus Rate"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.056",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Bonus Balance Tier 3",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250000.01",
+       "maximumValue": "1000000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalValue": "Customer must grow their total Save account balances by at least $1 each month, excluding interest credits. Does not include accounts that are linked as offsets at the end of the month.",
+     "additionalInfo": "Everyday Bonus Rate"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Bonus Balance Tier 4",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "1000000.01",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalValue": "Customer must grow their total Save account balances by at least $1 each month, excluding interest credits. Does not include accounts that are linked as offsets at the end of the month.",
+     "additionalInfo": "Everyday Bonus Rate"
+    },
+    {
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.009",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Welcome Bonus Tier 1",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "100000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalValue": "P4M",
+     "additionalInfo": "Welcome Bonus for eligible new customers. Only paid when Bonus Interest criteria is met. Rates on Shared accounts may be different."
+    },
+    {
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.009",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Welcome Bonus Tier 2",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "100000.01",
+       "maximumValue": "250000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalValue": "P4M",
+     "additionalInfo": "Welcome Bonus for eligible new customers. Only paid when Bonus Interest criteria is met. Rates on Shared accounts may be different."
+    },
+    {
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.009",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Welcome Bonus Tier 3",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250000.01",
+       "maximumValue": "1000000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalValue": "P4M",
+     "additionalInfo": "Welcome Bonus for eligible new customers. Only paid when Bonus Interest criteria is met. Rates on Shared accounts may be different."
+    },
+    {
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.0",
+     "calculationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Welcome Bonus Tier 4",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "1000000.01",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalValue": "P4M",
+     "additionalInfo": "Welcome Bonus for eligible new customers. Only paid when Bonus Interest criteria is met. Rates on Shared accounts may be different."
+    }
+   ]
+  }
+ },
+ "tcu-225": {
+  "brand": "Traditional Credit Union",
+  "raw": {
+   "productId": "TCU001",
+   "effectiveFrom": "2023-03-01T00:00:00.000+11:00",
+   "effectiveTo": "2027-10-31T00:00:00.000+11:00",
+   "lastUpdated": "2025-10-31T00:00:00.000+11:00",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "S1 Everyday Account",
+   "description": "Everyday transaction and savings account.for members who utilse branch and online banknig channels",
+   "brand": "TCU",
+   "isTailored": false,
+   "additionalInformation": {
+    "overviewUri": "https://tcu.com.au/personal-banking-2/",
+    "termsUri": "https://tcu.com.au/wp-content/uploads/2025/10/Account-Access-Facility-Conditions-of-Use-PB-Accounts-v23-011125.pdf",
+    "feesAndPricingUri": "https://tcu.com.au/wp-content/uploads/2025/10/Savings-and-Investment-accounts-IFC-v26-011125.pdf",
+    "additionalOverviewUris": [],
+    "additionalTermsUris": [],
+    "additionalEligibilityUris": [],
+    "additionalFeesAndPricingUris": [],
+    "additionalBundleUris": []
+   },
+   "cardArt": [],
+   "bundles": [],
+   "features": [
+    {
+     "featureType": "CARD_ACCESS"
+    },
+    {
+     "featureType": "DIGITAL_BANKING"
+    },
+    {
+     "featureType": "ADDITIONAL_CARDS"
+    },
+    {
+     "featureType": "BILL_PAYMENT"
+    }
+   ],
+   "constraints": [],
+   "eligibility": [],
+   "fees": [],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.01",
+     "calculationFrequency": "P1D",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "S1 Interest Rate Tier 1",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": 1.0,
+       "maximumValue": 999.99,
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "2.00",
+     "calculationFrequency": "P1D",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "S1 Interest Rate Tier 2",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": 1000.0,
+       "maximumValue": 0.0,
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    }
+   ],
+   "lendingRates": []
+  }
+ }
+}
